@@ -1,5 +1,5 @@
 const PIT_VERSION = "v1.3.0-mochirobo-counter-v2";
-const DEFAULT_MODEL = "gpt-5-nano";
+const DEFAULT_MODEL = "gpt-6-luna";
 
 function envStatus(value) {
   return value ? "設定済み" : "未設定";

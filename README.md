@@ -16,7 +16,7 @@ TikTokなどから来る大量の相手へ、OpenAI APIをできるだけ安く�
 ## 動作
 
 - LINEのテキストメッセージにだけAIで返信
-- 標準モデルは `gpt-5-nano`
+- 標準モデルは `gpt-6-luna`
 - 入力は先頭300文字まで
 - 返信は原則1文、最大120文字
 - OpenAI出力上限は48トークン
@@ -33,10 +33,10 @@ OPENAI_API_KEY=OpenAIのAPIキー
 ## 任意環境変数
 
 ```text
-OPENAI_MODEL=gpt-5-nano
+OPENAI_MODEL=gpt-6-luna
 ```
 
-`OPENAI_MODEL` を設定しない場合も `gpt-5-nano` を使用します。
+`OPENAI_MODEL` を設定しない場合も `gpt-6-luna` を使用します。
 
 ## 不要になった環境変数
 

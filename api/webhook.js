@@ -7,7 +7,7 @@ const OPENAI_RESPONSES_ENDPOINT = "https://api.openai.com/v1/responses";
 const SUPABASE_RPC_ENDPOINT = "/rest/v1/rpc/increment_mochirobo_message_counters";
 
 const PIT_VERSION = "v1.3.0-mochirobo-counter-v2";
-const DEFAULT_MODEL = "gpt-5-nano";
+const DEFAULT_MODEL = "gpt-6-luna";
 const MAX_INPUT_CHARS = 300;
 const MAX_REPLY_CHARS = 120;
 const MAX_OUTPUT_TOKENS = 48;
@@ -113,7 +113,7 @@ async function generateShortReply(userText) {
       model,
       instructions: MOCHIROBO_INSTRUCTIONS,
       input: inputText,
-      reasoning: { effort: "minimal" },
+      reasoning: { effort: "none" },
       text: { verbosity: "low" },
       max_output_tokens: MAX_OUTPUT_TOKENS
     })
